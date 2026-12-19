@@ -24,3 +24,55 @@ input {
   padding: 8px 24px;
   width: 400px;
 }
+
+
+/*My Added Code*/
+ul {
+  list-style: none;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.content {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  background: #eeeeee;
+  align-content: end;
+}
+.left-links {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  padding-left: 16px;
+}
+
+.right-links {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  margin-right: 16px;
+}
+
+button {
+  padding: 8px;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(80, 78, 78);
+}
